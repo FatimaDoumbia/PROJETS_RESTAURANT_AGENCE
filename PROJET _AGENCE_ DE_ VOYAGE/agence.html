@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Explorer</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="#">
+            Travel Explorer
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Accueil</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#destinations">Destinations</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#circuits">Circuits</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+
+            </ul>
+        </div>
+
+    </div>
+</nav>
+<section class="d-flex align-items-center justify-content-center text-center text-white vh-100"
+style="background-image:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');
+background-size:cover;
+background-position:center;">
+
+    <div class="container">
+        <h1 class="display-3 fw-bold">
+            Explorez le Monde
+        </h1>
+
+        <p class="lead">
+            Découvrez des destinations de rêve et créez des souvenirs inoubliables.
+        </p>
+
+        <a href="#destinations" class="btn btn-warning btn-lg">
+            Découvrir nos destinations
+        </a>
+    </div>
+
+</section>
+<section id="destinations" class="py-5">
+    <div class="container">
+
+        <h2 class="text-center mb-5">
+            Nos Destinations
+        </h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34"
+                         class="card-img-top"
+                         alt="Paris"
+                         style="height:250px; object-fit:cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Paris</h5>
+                        <p class="card-text">
+                            Découvrez la ville lumière et ses monuments emblématiques.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="https://images.unsplash.com/photo-1537953773345-d172ccf13cf1"
+                         class="card-img-top"
+                         alt="Bali"
+                         style="height:250px; object-fit:cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Bali</h5>
+                        <p class="card-text">
+                            Profitez des plages paradisiaques et de la culture locale.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c"
+                         class="card-img-top"
+                         alt="Dubaï"
+                         style="height:250px; object-fit:cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Dubaï</h5>
+                        <p class="card-text">
+                            Découvrez le luxe, les gratte-ciel et les déserts fascinants.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<section id="circuits" class="py-5 bg-light">
+    <div class="container">
+
+        <h2 class="text-center mb-5">
+            Nos Circuits Organisés
+        </h2>
+
+        <div class="accordion" id="accordionVoyages">
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#voyage1">
+                        Circuit Europe
+                    </button>
+                </h2>
+
+                <div id="voyage1"
+                     class="accordion-collapse collapse show"
+                     data-bs-parent="#accordionVoyages">
+
+                    <div class="accordion-body">
+                        Voyage à travers Paris, Rome et Barcelone.
+                        <br>
+                        <a href="#">Voir les détails</a>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#voyage2">
+                        Circuit Asie
+                    </button>
+                </h2>
+
+                <div id="voyage2"
+                     class="accordion-collapse collapse"
+                     data-bs-parent="#accordionVoyages">
+
+                    <div class="accordion-body">
+                        Explorez Bali, Bangkok et Singapour.
+                        <br>
+                        <a href="#">Voir les détails</a>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#voyage3">
+                        Circuit Moyen-Orient
+                    </button>
+                </h2>
+
+                <div id="voyage3"
+                     class="accordion-collapse collapse"
+                     data-bs-parent="#accordionVoyages">
+
+                    <div class="accordion-body">
+                        Découvrez Dubaï, Abu Dhabi et Doha.
+                        <br>
+                        <a href="#">Voir les détails</a>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<section id="contact" class="py-5">
+    <div class="container">
+
+        <h2 class="text-center mb-4">
+            Contactez-nous
+        </h2>
+
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+
+                <form>
+
+                    <div class="mb-3">
+                        <label class="form-label">Nom</label>
+                        <input type="text" class="form-control">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Adresse électronique</label>
+                        <input type="email" class="form-control">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Destination d'intérêt</label>
+                        <input type="text" class="form-control">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Message</label>
+                        <textarea class="form-control" rows="5"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        Envoyer
+                    </button>
+
+                </form>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+<footer class="bg-dark text-white py-4">
+    <div class="container text-center">
+
+        <p class="mb-3">
+            © 2026 Travel Explorer. Tous droits réservés.
+        </p>
+
+        <a href="#" class="text-white me-3">
+            <i class="bi bi-facebook"></i>
+        </a>
+
+        <a href="#" class="text-white me-3">
+            <i class="bi bi-instagram"></i>
+        </a>
+
+        <a href="#" class="text-white me-3">
+            <i class="bi bi-twitter-x"></i>
+        </a>
+
+        <a href="#" class="text-white">
+            <i class="bi bi-youtube"></i>
+        </a>
+
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
